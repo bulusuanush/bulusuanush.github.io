@@ -1,0 +1,48 @@
+.split-cover,.split-calculator{--saved:#90C9B9;--kept:var(--green);--cost:#7A807C;--loss:#982D23;--line:#CADBD2;background:#F3F7F4}
+.split-cover{border-top:3px solid var(--green);padding:clamp(18px,2.3vw,32px);font-size:16px;line-height:1.45;min-width:0}
+.essay .split-cover p{margin:0;line-height:1.45}
+.split-cover .eyebrow{font-size:11px}
+.essay .split-cover h2{font-size:clamp(25px,2.4vw,34px);line-height:1.2;letter-spacing:-.03em;margin:10px 0}
+.essay .split-cover>p:not(.eyebrow,.foot){font-size:16px;text-wrap:balance}
+.math{display:flex;align-items:center;gap:9%;margin:22px 0}
+.squares{display:grid;grid-template-columns:repeat(10,1fr);gap:3px;width:46%;max-width:208px;aspect-ratio:1;flex:none}
+.squares i,.key div::before{background:var(--saved);border-radius:2px;font-style:normal}
+.squares .kept,.key .kept::before{background:var(--kept)}
+.squares .cost,.key .cost::before{background:var(--cost)}
+.squares .lost,.at-a-loss .key .kept::before{background:var(--saved);box-shadow:inset 0 0 0 2px var(--loss)}
+.key,.key dd,.results,.results dd{margin:0}
+.key div{position:relative;padding-left:20px;font-size:14px}.key div+div{margin-top:12px}
+.key div::before{content:"";position:absolute;left:0;top:5px;width:11px;height:11px}
+.key dd{font:700 25px/1.2 var(--display);letter-spacing:-.035em}
+.at-a-loss [data-value="contribution"]{color:var(--loss)}
+.control{display:grid;grid-template-columns:1fr auto;align-items:baseline;gap:0 16px}
+.split-cover .control{border-top:1px solid var(--line);padding-top:12px}
+.control label{font-weight:700}.control b{font:700 25px/1.3 var(--display);color:var(--green);letter-spacing:-.03em}
+.control input{-webkit-appearance:none;appearance:none;grid-column:1/-1;width:100%;height:44px;margin:0;background:none;cursor:pointer}
+.control input::-webkit-slider-runnable-track{height:6px;border-radius:3px;background:linear-gradient(90deg,var(--green) var(--at,12.5%),#B9CCC2 0)}
+.control input::-moz-range-track{height:6px;border-radius:3px;background:linear-gradient(90deg,var(--green) var(--at,12.5%),#B9CCC2 0)}
+.control input::-webkit-slider-thumb{-webkit-appearance:none;width:22px;height:22px;margin-top:-8px;border:0;border-radius:50%;background:var(--green)}
+.control input::-moz-range-thumb{width:22px;height:22px;border:0;border-radius:50%;background:var(--green)}
+.control input:focus-visible{outline:3px solid #A05513;outline-offset:-2px}
+.ends{grid-column:1/-1;display:flex;justify-content:space-between;gap:8px}
+.essay .ends,.essay .split-cover .foot{font-size:13px;color:#40584C}
+.essay .split-cover .foot{margin:14px 0 6px;min-height:2.9em}
+.more,.reset{display:inline-block;padding:10px 0;font-weight:700;font-size:15px;color:var(--green);text-decoration:underline;text-underline-offset:4px}
+.more:hover,.reset:hover{text-decoration-thickness:2px}
+.split-calculator{margin:38px 0;font-size:16px;line-height:1.5;scroll-margin-top:20px}
+.split-calculator summary{padding:18px clamp(16px,2vw,24px);font-weight:700;color:var(--green)}
+.inside{padding:0 clamp(16px,2vw,24px) 20px}
+.essay .inside p{font-size:16px;line-height:1.5;margin:0 0 18px}
+.results{border-top:1px solid var(--line);margin:8px 0 18px}
+.results div{display:flex;align-items:center;justify-content:space-between;gap:16px;border-bottom:1px solid var(--line);padding:10px 0}
+.results dt{font-weight:700}.results dt span{display:block;font-weight:400;font-size:14px;color:#40584C}
+.results dd{font:700 24px/1.2 var(--display);letter-spacing:-.03em;white-space:nowrap}
+.essay .inside .note{font-weight:700;margin-bottom:6px;min-height:3em}
+.essay .inside .terms{border-top:1px solid var(--line);padding-top:16px;margin:14px 0 0;font-size:14px;color:#40584C}
+.inside table{border-collapse:collapse;width:100%;font-size:15px;margin-bottom:16px}
+.inside caption{text-align:left;font-weight:700;padding-bottom:8px}
+.inside :is(th,td){border-bottom:1px solid var(--line);padding:8px 8px 8px 0;text-align:left;vertical-align:bottom}
+@media(max-width:760px){.essay .inside .note{min-height:6em}.essay .split-cover .foot{min-height:5.8em}}
+@media(max-width:360px){.math{gap:6%}.key dd{font-size:21px}}
+@media(prefers-reduced-motion:no-preference){.squares i{transition:background-color .15s}}
+@media(forced-colors:active){.squares i,.key div::before{forced-color-adjust:none}}

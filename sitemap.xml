@@ -1,12 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>https://anushbulusu.com/</loc></url>
-<url><loc>https://anushbulusu.com/writing/</loc></url>
-<url><loc>https://anushbulusu.com/work/first-sale/</loc></url>
+<url><loc>https://anushbulusu.com/about/</loc></url>
+<url><loc>https://anushbulusu.com/how-i-lead/</loc></url>
 <url><loc>https://anushbulusu.com/how-i-lead/migration/</loc></url>
+<url><loc>https://anushbulusu.com/work/</loc></url>
+<url><loc>https://anushbulusu.com/work/first-sale/</loc></url>
 <url><loc>https://anushbulusu.com/work/order-ownership/</loc></url>
 <url><loc>https://anushbulusu.com/work/shared-editor/</loc></url>
-<url><loc>https://anushbulusu.com/about/</loc></url>
-<url><loc>https://anushbulusu.com/work/</loc></url>
-<url><loc>https://anushbulusu.com/how-i-lead/</loc></url>
+<url><loc>https://anushbulusu.com/writing/</loc></url>
+<url><loc>https://anushbulusu.com/writing/ai-product-that-destroys-your-own-revenue/</loc><lastmod>2026-12-23</lastmod></url>
 </urlset>
