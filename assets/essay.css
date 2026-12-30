@@ -7,11 +7,12 @@ article.essay{width:100%;padding-top:0}
 .with-cover{max-width:none;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:5%;align-items:center}
 .spread .eyebrow{margin:0}
 .essay h1{margin:16px 0 26px;font-size:clamp(33px,3.95vw,55px);line-height:1.11}
+.essay .standfirst{font-size:clamp(17px,1.55vw,21px);line-height:1.5;margin:0 0 22px;color:var(--dim)}
 .byline{display:flex;align-items:center;gap:13px}
 .byline img{width:44px;height:44px;border-radius:50%}
 .essay .byline p{margin:0;font-size:16px;line-height:1.45;color:var(--dim)}
 .essay .byline a{display:block;color:var(--ink);font-weight:700;text-decoration:none}.essay .byline a:hover{color:var(--green);text-decoration:underline}
-.byline span{white-space:nowrap}
+.byline span{white-space:nowrap}.byline span+span{display:block}
 #interactive{min-width:0;scroll-margin-top:16px}#start{scroll-margin-top:-8px}#start:focus{outline:none}
 .to-text{display:none}
 .cover img{display:block;width:100%}figcaption{margin-top:10px;font-size:15px;color:var(--dim)}
@@ -19,6 +20,7 @@ article.essay{width:100%;padding-top:0}
 .copy{border-top:1px solid var(--rule);padding-top:clamp(26px,2.8vw,40px)}
 .essay .copy>p{font-size:clamp(18px,1.45vw,20px);line-height:1.67;margin:0 0 1.25em}
 .essay .copy>h2{font-size:clamp(25px,2.35vw,33px);line-height:1.22;letter-spacing:-.028em;margin:1.85em 0 .7em;scroll-margin-top:24px}
+.essay .copy>h3{font-size:clamp(21px,1.75vw,25px);line-height:1.3;margin:1.7em 0 .5em}
 .essay .copy>blockquote{margin:0 0 1.2em;padding:0;border:0}
 .essay .copy>blockquote p{margin:0;font-size:clamp(22px,2vw,28px);line-height:1.36}
 .essay .copy>.aside{border-left:2px solid var(--green);padding-left:18px;font-size:17px;line-height:1.45}
@@ -28,5 +30,7 @@ article.essay{width:100%;padding-top:0}
 .after{border-top:1px solid var(--rule);margin-top:44px;padding-top:18px}
 .essay .after h2.eyebrow{margin:34px 0 16px}
 .after .next{margin-top:0}
+.writer{border-left:2px solid var(--green);padding-left:20px;margin:12px 0 26px}
+.essay .writer p{font-size:17px;line-height:1.55;margin:0}
 @media(max-width:940px){.with-cover{grid-template-columns:minmax(0,1fr);gap:30px;max-width:665px}.essay h1{font-size:clamp(32px,5.6vw,46px)}}
 @media(max-width:760px){.essay h1{font-size:clamp(29px,8.6vw,40px);margin:12px 0 20px}.essay .byline p{font-size:15px}.to-text{display:inline-flex;align-items:center;gap:7px;min-height:44px;margin:8px 0 -14px;font-size:15px;font-weight:700;color:var(--green)}.to-text .arrow{width:.95em;height:.95em}.spread{padding-top:26px}.after{margin-top:34px}}
